@@ -567,11 +567,11 @@
       "kind": "door",
       "category": "story",
       "region": "Vice City",
-      "area": null,
+      "area": "Waxman Island",
       "mission": "First Impressions",
-      "where": "Shutter keypad at the loading area. Raul's black car is inside.",
-      "clue": "Saved to your phone Notes during the mission.",
-      "status": "reported",
+      "where": "Wall panel beside the shutter of the loading garage on Waxman Island, where the First Impressions mission starts. Raul's black car is inside.",
+      "clue": "Saved to your phone Notes during the mission. It is a fixed story code, so 2404 works in every save.",
+      "status": "verified",
       "url": "https://gta6safecode.com/safe/first-impressions-garage/"
     },
     {
@@ -1091,8 +1091,8 @@
       "region": "Mount Kalaga & Countryside",
       "area": "Pelican Valley",
       "mission": null,
-      "where": "Computer inside the outpost.",
-      "clue": "Chalked on the floor of a side room among other words. It is one of four choices at the login screen.",
+      "where": "Computer inside the house of the abandoned crab research outpost in the Pelican Valley swamp, south of Hamlet. The safe is in the same house.",
+      "clue": "Scratched into the floorboards of a small side room among other words; CLEAVES is the only one not crossed out. It is one of four choices at the login screen.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/pelican-valley-computer/"
     },

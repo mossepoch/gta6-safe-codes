@@ -62,7 +62,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Abandoned laundry, Belville](https://gta6safecode.com/safe/belville-abandoned-laundry/) | `62412` | safe | Vice City | verified |
 | [Vespucci Mansion (armory safes)](https://gta6safecode.com/safe/vespucci-mansion/) | `No code` | safe | Vice City | verified |
 | [Marbelle Hotel (haunted hotel)](https://gta6safecode.com/safe/marbelle-hotel/) | `955214` | safe | Vice City | verified |
-| [First Impressions loading garage](https://gta6safecode.com/safe/first-impressions-garage/) | `2404` | door | Vice City | reported |
+| [First Impressions loading garage](https://gta6safecode.com/safe/first-impressions-garage/) | `2404` | door | Vice City | verified |
 | [Cigar Import Front (back-room door)](https://gta6safecode.com/safe/cigar-import-front/) | `1426` | door | Vice City | verified |
 | [Mall Rats jewelry store (Ocean Beach mall)](https://gta6safecode.com/safe/mall-rats-jewelry-store/) | `4207` | safe | Vice City | verified |
 | [Fast Cash pawn shop (Little Cuba)](https://gta6safecode.com/safe/fast-cash-pawn/) | `Random` | safe | Vice City | verified |
