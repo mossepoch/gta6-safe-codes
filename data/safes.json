@@ -1239,10 +1239,10 @@
       "kind": "safe",
       "category": "story",
       "region": "Other locations",
-      "area": null,
+      "area": "Sundown Private Airfield, Leonard County",
       "mission": "The Last Mile: Passing the Torch",
       "where": "Back room through the red door of the hangar.",
-      "clue": "Found during Pilot Pete's mission.",
+      "clue": "Found during Pilot Pete's mission. The code is fixed, so you can type 3718 as soon as you reach the keypad; a wrong entry just shows \"Wrong safe code.\"",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/sundown-airfield-hangar/"
     },
@@ -1307,15 +1307,17 @@
       "altCodes": [
         "2134",
         "2341",
-        "2314"
+        "2314",
+        "3142",
+        "1324"
       ],
       "kind": "door",
       "category": "random",
       "region": "Other locations",
-      "area": null,
+      "area": "South Point Airfield, between Hamlet and Gambit Bay, east of the Manatee Motel",
       "mission": null,
       "where": "Keypad of the bunker in the alien rescue easter egg.",
-      "clue": "Use the number shown above the keypad in your own alien dream: count the groups of lines from left to right, and each group is one digit. Players have reported 2134, 2341 and 2314.",
+      "clue": "Use the number shown above the keypad in your own alien dream: count the groups of lines from left to right, and each group is one digit. Players have reported 2134 (GameSpot's usual number), 2341, 2314, 3142 and 1324, which is why we treat it as changing between saves.",
       "status": "conflicting",
       "url": "https://gta6safecode.com/safe/south-point-airfield-bunker/"
     },
