@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 104,
+  "count": 105,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1260,6 +1260,24 @@
       "clue": "The code is on a green sticky note on the reception desk downstairs: 4377. Other paper in the house is a red herring; a paperback called Lights, Camera, Affirmative Action holds no code.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/tiger-mansion/"
+    },
+    {
+      "slug": "catalan-key-guarded-house",
+      "name": "Catalan Key guarded house",
+      "code": "Varies",
+      "altCodes": [
+        "4567",
+        "3804"
+      ],
+      "kind": "safe",
+      "category": "random",
+      "region": "Vice City",
+      "area": "Catalan Key, the island south of Vice City (GTABase files it under Gloriana Key)",
+      "mission": null,
+      "where": "Office on the upper floor of a guarded house on Catalan Key.",
+      "clue": "The number is different in every game. Read the sticky note on a desk on the lower floor, near the front entrance, then go upstairs. GTABase lists 4567 and a member's 3804: those are other players' codes and yours will most likely differ.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/catalan-key-guarded-house/"
     },
     {
       "slug": "carter-mining-boathouse",
