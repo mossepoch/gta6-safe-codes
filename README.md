@@ -86,7 +86,8 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Big Day Motel, Room 115](https://gta6safecode.com/safe/big-day-motel-room-115/) | `4242` | safe | Ambrosia & Leonard County | verified |
 | [Mount Hailes Country Club](https://gta6safecode.com/safe/mount-hailes-club/) | `1818` | safe | Ambrosia & Leonard County | verified |
 | [Farm Fix Meth Lab (McKittrick Farm)](https://gta6safecode.com/safe/farm-fix-meth-lab/) | `2121` | safe | Ambrosia & Leonard County | verified |
-| [Kowalski jewelry store](https://gta6safecode.com/safe/kowalski-jewelry/) | `Random` | safe | Ambrosia & Leonard County | reported |
+| [Kowalski jewelry store](https://gta6safecode.com/safe/kowalski-jewelry/) | `1282` | safe | Ambrosia & Leonard County | reported |
+| [Skala Diamonds](https://gta6safecode.com/safe/skala-diamonds/) | `2407` | safe | Ambrosia & Leonard County | reported |
 | [Victoria Lee Jeweler](https://gta6safecode.com/safe/victoria-lee-jeweler/) | `Random` | safe | Other locations | conflicting |
 | [Walker Farm](https://gta6safecode.com/safe/walker-farm/) | `No code` | safe | Ambrosia & Leonard County | verified |
 | [Sunrise RV Park dock warehouse](https://gta6safecode.com/safe/sunrise-rv-park/) | `6769` | safe | Grassrivers & Alligator Creek | verified |

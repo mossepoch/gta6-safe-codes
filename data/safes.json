@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 85,
+  "count": 86,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -890,8 +890,8 @@
       "region": "Ambrosia & Leonard County",
       "area": "Western Ambrosia, by the railway tracks",
       "mission": null,
-      "where": "Small metal safe on a desk in the second-floor office, immediately to the right as you walk in. The roof skylight drops you onto that floor.",
-      "clue": "No keypad and no code: choose Break Open and turn the stick until the lock gives.",
+      "where": "Small metal safe on a desk in the second-floor office, immediately to the right as you walk in. The roof skylight drops you onto that floor. GTABoom found it on a wooden corner table in the upstairs lounge with sofas and windows over the shop floor, so check that room if the desk is empty.",
+      "clue": "No keypad and no code: choose Break Open and turn the stick until the lock gives. GTABoom's run also had no number to enter, only the interaction prompt.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/irons-building-supply/"
     },
@@ -943,19 +943,36 @@
     {
       "slug": "kowalski-jewelry",
       "name": "Kowalski jewelry store",
-      "code": "Random",
+      "code": "1282",
       "altCodes": [
         "0601"
       ],
       "kind": "safe",
-      "category": "random",
+      "category": "story",
       "region": "Ambrosia & Leonard County",
       "area": "Waning Sands, Leonard County",
-      "mission": "Smash 'n' Grab (jewelry stores open in Chapter 3)",
-      "where": "Back-office safe of Kowalski, a high-end jewelry store in Waning Sands. GTA6Heists places it in Unit 01 of the Evergreen Mall.",
-      "clue": "GTA6Heists saw 0601 on screen in one run, but jewelry store safes in free roam get a new code per save, so treat it as a one-off. Threaten an employee and choose \"Safe Code?\", or check the back office for a note; a sticky bomb opens it if neither works.",
+      "mission": "Yasmani's Vangelico Ring job (Chapter 3); also a free-roam Smash 'n' Grab",
+      "where": "Office straight ahead behind the staff-only door at the back of the store; the alarm panel is right next to that door. GTA6Heists places the store in Unit 01 of the Evergreen Mall in Waning Sands.",
+      "clue": "1282 is the Kowalski code GameRant and gta6.house give for Yasmani's Vangelico Ring job. Outside that job the store is an ordinary Smash 'n' Grab, and free-roam jewelry safes get a new code per save: GTA6Heists saw 0601 on screen in one run. If neither works, threaten an employee and choose \"Safe Code?\", look for a note in the office, or use a sticky bomb.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/kowalski-jewelry/"
+    },
+    {
+      "slug": "skala-diamonds",
+      "name": "Skala Diamonds",
+      "code": "2407",
+      "altCodes": [
+        "5319"
+      ],
+      "kind": "safe",
+      "category": "story",
+      "region": "Ambrosia & Leonard County",
+      "area": "Waning Sands, Leonard County (across the food court from Kowalski)",
+      "mission": "Yasmani's Vangelico Ring job (Chapter 3); also a free-roam Smash 'n' Grab",
+      "where": "The safe has a small room of its own off the main shop floor. The staff-only door with the alarm panel and the CCTV office are separate, so do those first.",
+      "clue": "2407 is the Skala Diamonds code GameRant and gta6.house give for Yasmani's Vangelico Ring job. In free roam the store is an ordinary Smash 'n' Grab and jewelry safes get a new code per save; one YouTube short shows 5319 at Skala. Threaten a clerk, look for a note, or use a sticky bomb if the number fails.",
+      "status": "reported",
+      "url": "https://gta6safecode.com/safe/skala-diamonds/"
     },
     {
       "slug": "victoria-lee-jeweler",
