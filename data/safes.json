@@ -801,9 +801,7 @@
       "slug": "palmer-fishing-warehouse",
       "name": "Palmer Fishing Warehouse",
       "code": "1886",
-      "altCodes": [
-        "1887"
-      ],
+      "altCodes": [],
       "kind": "safe",
       "category": "gang",
       "region": "Watson Bay",
@@ -1206,9 +1204,7 @@
       "slug": "mount-kalaga-firewatch-shed",
       "name": "Mount Kalaga firewatch shed",
       "code": "69185",
-      "altCodes": [
-        "691865"
-      ],
+      "altCodes": [],
       "kind": "door",
       "category": "hidden",
       "region": "Mount Kalaga & Countryside",
