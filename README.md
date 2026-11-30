@@ -65,7 +65,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [First Impressions loading garage](https://gta6safecode.com/safe/first-impressions-garage/) | `2404` | door | Vice City | reported |
 | [Cigar Import Front (back-room door)](https://gta6safecode.com/safe/cigar-import-front/) | `1426` | door | Vice City | verified |
 | [Mall Rats jewelry store (Ocean Beach mall)](https://gta6safecode.com/safe/mall-rats-jewelry-store/) | `4207` | safe | Vice City | verified |
-| [Fast Cash pawn shop (Little Cuba)](https://gta6safecode.com/safe/fast-cash-pawn/) | `Random` | safe | Vice City | reported |
+| [Fast Cash pawn shop (Little Cuba)](https://gta6safecode.com/safe/fast-cash-pawn/) | `Random` | safe | Vice City | verified |
 | [Payday Loans stores](https://gta6safecode.com/safe/payday-loans/) | `Random` | safe | Vice City | conflicting |
 | [Pawn City pawn shop](https://gta6safecode.com/safe/pawn-city/) | `Random` | safe | Vice City | reported |
 | [White Sands Jewelry Pawn](https://gta6safecode.com/safe/white-sands-jewelry-pawn/) | `Random` | safe | Vice City | reported |

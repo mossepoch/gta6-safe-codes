@@ -614,9 +614,9 @@
       "region": "Vice City",
       "area": "Little Cuba",
       "mission": "Smash 'n' Grab (pawn shops open after Coffee Break, Chapter 2)",
-      "where": "Back-room safe of the Fast Cash pawn shop in Little Cuba, one of the 15 pawn shops you can rob as a Smash 'n' Grab.",
-      "clue": "No guide has found a fixed number: free-roam pawn and jewelry store safes get their code per save, so a number copied from someone else won't open yours. Aim at an employee before anyone gets hurt and pick \"Safe Code?\", or look for a written note in the back office.",
-      "status": "reported",
+      "where": "Office at the back of the Fast Cash pawn shop in northern Little Cuba, across the street from Aleja's Cafe. It's one of the 15 pawn shops you can rob as a Smash 'n' Grab, and the office holds two safes: one with a keypad and one locked safe with no code.",
+      "clue": "No guide has found a fixed number: free-roam pawn and jewelry store safes get their code per save, so a number copied from someone else won't open yours. Aim at an employee before anyone gets hurt and keep threatening until \"Safe Code?\" appears; Game8 warns that a knocked-out or dead clerk can't give it to you. The second office safe needs no code, just Break Open.",
+      "status": "verified",
       "url": "https://gta6safecode.com/safe/fast-cash-pawn/"
     },
     {
@@ -649,7 +649,7 @@
       "region": "Vice City",
       "area": "Salton, Vice-Dale County (GTA Six Map files it under Little Cuba)",
       "mission": "Smash 'n' Grab (pawn shops open after Coffee Break, Chapter 2)",
-      "where": "Back-room safe of Pawn City, a low-security pawn shop and one of the 15 pawn shops you can rob as a Smash 'n' Grab. GTABase and The Click place it in Salton, Vice-Dale County.",
+      "where": "Back-room safe of Pawn City, a low-security pawn shop and one of the 15 pawn shops you can rob as a Smash 'n' Grab. GTABase and The Click place it in Salton, Vice-Dale County; gta6.house describes it as the pawn shop near Vice City Firearms by the airport.",
       "clue": "Pawn shop safes in free roam get a new code per save. One fan safe-code database lists 3562, but the same site says store and pawn shop codes change, and the other guides give no fixed number. Threaten an employee and pick \"Safe Code?\", look for a note in the back office, or use a sticky bomb.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/pawn-city/"
