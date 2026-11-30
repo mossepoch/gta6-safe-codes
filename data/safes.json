@@ -844,7 +844,7 @@
       "area": "Watson Bay branch; other Shorefront branches in Rockridge, Ocean Beach, Downtown Vice City and Ambrosia",
       "mission": "Bank Jobs (marked bills need the Dye Pack Jammer from Credit Check, Chapter 3)",
       "where": "Office safe at the end of the Staff Only corridor of the Shorefront bank on a Watson Bay street, behind a heavy orange Restricted door. The back door opens onto a small car park.",
-      "clue": "No fixed code. Hold up the staff and they give you the code for your run (GTA6Heists saw 0450 at Watson Bay). Other branches in GTA6Heists' runs: Rockridge 6896 on a green sticky note on the security-room desk drawer, Ambrosia 4429 on a sticky note in the back office, Ocean Beach 0193 and Downtown 8126 from a staff member at gunpoint. Tracker.gg and GTA6Info both treat these bank and store safes as codes that change every time, so use the number your game shows; Plant Explosive on the safe also works.",
+      "clue": "No fixed code. Hold up the staff and they give you the code for your run (GTA6Heists saw 0450 at Watson Bay). Other branches in GTA6Heists' runs: Rockridge 6896 on a green sticky note on the security-room desk drawer, Ambrosia 4429 on a sticky note in the back office, Ocean Beach 0193 and Downtown 8126 from a staff member at gunpoint. GTABase's map also pins a safe in Rockridge with 5454, without naming the building; OP.GG files the Shorefront Rockridge safe as different in every save, so treat 5454 as one player's number, not yours. Tracker.gg and GTA6Info both treat these bank and store safes as codes that change every time, so use the number your game shows; Plant Explosive on the safe also works.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/shorefront-bank/"
     },
