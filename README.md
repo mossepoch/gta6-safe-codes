@@ -106,11 +106,29 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Mount Kalaga firewatch shed](https://gta6safecode.com/safe/mount-kalaga-firewatch-shed/) | `69185` | door | Mount Kalaga & Countryside | verified |
 | [Father Scrumpy's Red Apple Orchard garage](https://gta6safecode.com/safe/red-apple-orchard-garage/) | `360782` | door | Mount Kalaga & Countryside | verified |
 | [Sundown Private Airfield hangar](https://gta6safecode.com/safe/sundown-airfield-hangar/) | `3718` | safe | Other locations | verified |
+| [Tiger Mansion (house robbery)](https://gta6safecode.com/safe/tiger-mansion/) | `4377` | safe | Other locations | reported |
 | [Carter Mining Boathouse](https://gta6safecode.com/safe/carter-mining-boathouse/) | `Varies` | safe | Other locations | conflicting |
 | [South Point Airfield bunker](https://gta6safecode.com/safe/south-point-airfield-bunker/) | `Varies` | door | Other locations | conflicting |
 | ['74 Vamos garage](https://gta6safecode.com/safe/vamos-garage/) | `2727` | door | Other locations | verified |
 | [President's Bunker door (Sharktooth Island)](https://gta6safecode.com/safe/presidents-bunker-door/) | `010317` | door | Other locations | verified |
 | [President's Bunker safe](https://gta6safecode.com/safe/presidents-bunker-safe/) | `2975` | safe | Other locations | verified |
 | [IAA Black Site hatch](https://gta6safecode.com/safe/iaa-black-site-hatch/) | `085355` | door | Other locations | verified |
+| [Roval Jewelry (Decor District)](https://gta6safecode.com/safe/roval-jewelry/) | `Random` | safe | Vice City | reported |
+| [Legendary Custom Jewelry (Ocean Beach mall)](https://gta6safecode.com/safe/legendary-custom-jewelry/) | `Random` | safe | Vice City | reported |
+| [Ayoka Jewelers](https://gta6safecode.com/safe/ayoka-jewelers/) | `Random` | safe | Vice City | reported |
+| [Plush Jewelry (Tequesta)](https://gta6safecode.com/safe/plush-jewelry/) | `No code` | safe | Vice City | reported |
+| [Akoya Jewelers (Ocean Beach)](https://gta6safecode.com/safe/akoya-jewelers/) | `Random` | safe | Vice City | reported |
+| [Fleeca bank, Downtown](https://gta6safecode.com/safe/fleeca-downtown/) | `Random` | safe | Vice City | reported |
+| [Fleeca bank, Vice City International Airport](https://gta6safecode.com/safe/fleeca-vcia/) | `Random` | safe | Vice City | reported |
+| [Fleeca bank, Tequesta](https://gta6safecode.com/safe/fleeca-tequesta/) | `Random` | safe | Vice City | reported |
+| [Fleeca bank, Key Lento](https://gta6safecode.com/safe/fleeca-key-lento/) | `Random` | safe | Leonida Keys | reported |
+| [Fleeca bank, Peacock Bay](https://gta6safecode.com/safe/fleeca-peacock-bay/) | `Random` | safe | Vice City | reported |
+| [Lombank, Downtown](https://gta6safecode.com/safe/lombank-downtown/) | `Random` | safe | Vice City | reported |
+| [Lombank, Bayside](https://gta6safecode.com/safe/lombank-bayside/) | `Random` | safe | Vice City | reported |
+| [Gibson Brothers Bank (Capri)](https://gta6safecode.com/safe/gibson-brothers-bank/) | `Random` | safe | Other locations | reported |
+| [Druthers State Bank (Belville)](https://gta6safecode.com/safe/druthers-state-bank/) | `Random` | safe | Ambrosia & Leonard County | reported |
+| [Dorado Pawn (Vice City)](https://gta6safecode.com/safe/dorado-pawn/) | `Random` | safe | Vice City | reported |
+| [Vice City Gun & Pawn](https://gta6safecode.com/safe/vice-city-gun-pawn/) | `Random` | safe | Vice City | reported |
+| [Buck's Pawn Shop (Port Gellhorn)](https://gta6safecode.com/safe/bucks-pawn-shop/) | `Random` | safe | Port Gellhorn | reported |
 
 _Not affiliated with Rockstar Games or Take-Two Interactive._
