@@ -121,6 +121,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Plush Jewelry (Tequesta)](https://gta6safecode.com/safe/plush-jewelry/) | `No code` | safe | Vice City | reported |
 | [Akoya Jewelers (Ocean Beach)](https://gta6safecode.com/safe/akoya-jewelers/) | `Random` | safe | Vice City | reported |
 | [Icegem Diamonds & Watches (Downtown)](https://gta6safecode.com/safe/icegem-diamonds-watches/) | `Random` | safe | Vice City | verified |
+| [Keyline Painters (Key Lento)](https://gta6safecode.com/safe/keyline-painters/) | `Random` | safe | Leonida Keys | verified |
 | [Fleeca bank, Downtown](https://gta6safecode.com/safe/fleeca-downtown/) | `Random` | safe | Vice City | reported |
 | [Fleeca bank, Vice City International Airport](https://gta6safecode.com/safe/fleeca-vcia/) | `Random` | safe | Vice City | reported |
 | [Fleeca bank, Tequesta](https://gta6safecode.com/safe/fleeca-tequesta/) | `Random` | safe | Vice City | reported |

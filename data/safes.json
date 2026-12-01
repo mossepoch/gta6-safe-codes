@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 107,
+  "count": 108,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1499,6 +1499,24 @@
       "clue": "The number is written on a note in the back: in the small room just inside the rear metal door (on the workbench or table, next to some loose cash). Guides have printed 3831, 4228, 6405 and 9744 for this safe, each from a different playthrough, so treat them as other players' codes and read your own note.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/icegem-diamonds-watches/"
+    },
+    {
+      "slug": "keyline-painters",
+      "name": "Keyline Painters (Key Lento)",
+      "code": "Random",
+      "altCodes": [
+        "9946",
+        "1106"
+      ],
+      "kind": "safe",
+      "category": "random",
+      "region": "Leonida Keys",
+      "area": "Key Lento, south-east of Jason's safehouse",
+      "mission": "Free roam (no mission needed)",
+      "where": "In the office of the Keyline Painters warehouse. The crate with the crystals is at the back of the same warehouse.",
+      "clue": "The number is on a note pinned to the board above the crystal crate at the back of the warehouse; Focus mode (L3 + R3) highlights it. GTABase members logged 9946 and 1106, which are other players' codes: yours is most likely different, so read the board.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/keyline-painters/"
     },
     {
       "slug": "fleeca-downtown",
