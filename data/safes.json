@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 105,
+  "count": 106,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1462,6 +1462,26 @@
       "clue": "No one has published a working number for Akoya yet. Look for a sticky note in the back office, or as a last resort aim at an employee and keep pressing Threaten until the prompt reads Safe code?.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/akoya-jewelers/"
+    },
+    {
+      "slug": "icegem-diamonds-watches",
+      "name": "Icegem Diamonds & Watches (Downtown)",
+      "code": "Random",
+      "altCodes": [
+        "3831",
+        "4228",
+        "6405",
+        "9744"
+      ],
+      "kind": "safe",
+      "category": "random",
+      "region": "Vice City",
+      "area": "Downtown Vice City",
+      "mission": "Smash 'n' Grab free-roam robbery (jewelry stores open in Chapter 3)",
+      "where": "In the office through the left-hand door of the back hallway. The same office has the camera recorder on the table; the alarm panel is on the hallway wall next to the door that leads out to the shop floor.",
+      "clue": "The number is written on a note in the back: in the small room just inside the rear metal door (on the workbench or table, next to some loose cash). Guides have printed 3831, 4228, 6405 and 9744 for this safe, each from a different playthrough, so treat them as other players' codes and read your own note.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/icegem-diamonds-watches/"
     },
     {
       "slug": "fleeca-downtown",
