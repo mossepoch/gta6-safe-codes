@@ -981,7 +981,8 @@
       "code": "Random",
       "altCodes": [
         "0347",
-        "4330"
+        "4330",
+        "1237"
       ],
       "kind": "safe",
       "category": "random",
@@ -989,7 +990,7 @@
       "area": "Capri, on Leonida's west coast (Mariana County on fan maps)",
       "mission": "Smash 'n' Grab (jewelry stores open after Yasmani's Jewelry Jobs, Chapter 3)",
       "where": "Far corner of the back room, the staff room behind the white door at the rear of the store, in the same room as the camera recorder.",
-      "clue": "Guides disagree. gta6.house gives a fixed 0347 and says the in-game clue is a note beside a laptop in the room past the back room. GTA6Heists and Leonipedia say free-roam jewelry safes get a new code per save: GTA6Heists found 4330 on a green sticky note on the office table in one run, and Leonipedia lists no known code. Try 0347, then check the office note, or aim at a staff member and pick \"Safe Code?\". A sticky bomb opens it if nothing works.",
+      "clue": "Guides disagree. gta6.house gives a fixed 0347 and says the in-game clue is a note beside a laptop in the room past the back room. GTA6Heists and Leonipedia say free-roam jewelry safes get a new code per save: GTA6Heists found 4330 on a green sticky note on the office table in one run, and Leonipedia lists no known code. GTABase's map pins a Capri jeweler \"security box\" with 1237 from a member report, and other members report 1337, 8187 and 1234 there, which again points to a per-save code. Try 0347, then check the office note, or aim at a staff member and pick \"Safe Code?\". A sticky bomb opens it if nothing works.",
       "status": "conflicting",
       "url": "https://gta6safecode.com/safe/victoria-lee-jeweler/"
     },
