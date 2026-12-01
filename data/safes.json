@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 106,
+  "count": 107,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -197,7 +197,9 @@
         "2155",
         "3652",
         "1461",
-        "8794"
+        "8794",
+        "1747",
+        "9283"
       ],
       "kind": "safe",
       "category": "random",
@@ -205,7 +207,7 @@
       "area": "Washington Beach and Ocean Beach, Vice City",
       "mission": "Credit Check (Chapter 3), the first of Raul's Fleeca jobs",
       "where": "Credit Check hits three Fleeca branches in a row: Washington Beach (SW 4th and Vickery), the small Ocean Beach branch on Huevo Street (safe in the little back room next to the toilet), then the larger Ocean Beach branch on Thompson Street.",
-      "clue": "There's no single Fleeca code. Use Focus to spot the employee who knows it, threaten them and the code goes into your Notes; outside the mission it's also shown on a computer in the back office. Guides report different numbers for the same bank (0541, 1641, 2155 and 3652 for the first bank, 1257 for the second, 5228 or 8140 for the third), which fits a code drawn at random each time. Sticky bombs always work.",
+      "clue": "There's no single Fleeca code. Use Focus to spot the employee who knows it, threaten them and the code goes into your Notes; outside the mission it's also shown on a computer in the back office. Guides report different numbers for the same bank (0541, 1641, 2155 and 3652 for the first bank, 1257 for the second, 5228, 8140 or 1747 for the third), which fits a code drawn at random each time. Gameta also quotes a later Yasmani text with 9283 for the Ocean Beach Fleeca's back-room safe; that's one player's run, so check yours. Sticky bombs always work.",
       "status": "conflicting",
       "url": "https://gta6safecode.com/safe/fleeca-credit-check/"
     },
@@ -1278,6 +1280,21 @@
       "clue": "The number is different in every game. Read the sticky note on a desk on the lower floor, near the front entrance, then go upstairs. GTABase lists 4567 and a member's 3804: those are other players' codes and yours will most likely differ.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/catalan-key-guarded-house/"
+    },
+    {
+      "slug": "rococo-rich",
+      "name": "Rococo Rich (Yasmani's Watch Job)",
+      "code": "5853",
+      "altCodes": [],
+      "kind": "safe",
+      "category": "story",
+      "region": "Vice City",
+      "area": "Ocean Beach, Vice-Dale County",
+      "mission": "Yasmani's Watch Job (steal the Novak Watch)",
+      "where": "Keypad safe in the Staff Only area at the back of the store, just outside the office on the right.",
+      "clue": "Yasmani texts you the number when he gives you the job (\"grab it from the keypad safe ... 5853\"), so there's nothing to hunt for. 5853 is the code for his Watch Job; like the other job codes, a later free-roam robbery of the store may roll a different number, so read the note or threaten staff then.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/rococo-rich/"
     },
     {
       "slug": "carter-mining-boathouse",

@@ -108,6 +108,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Sundown Private Airfield hangar](https://gta6safecode.com/safe/sundown-airfield-hangar/) | `3718` | safe | Other locations | verified |
 | [Tiger Mansion (house robbery)](https://gta6safecode.com/safe/tiger-mansion/) | `4377` | safe | Other locations | reported |
 | [Catalan Key guarded house](https://gta6safecode.com/safe/catalan-key-guarded-house/) | `Varies` | safe | Vice City | verified |
+| [Rococo Rich (Yasmani's Watch Job)](https://gta6safecode.com/safe/rococo-rich/) | `5853` | safe | Vice City | verified |
 | [Carter Mining Boathouse](https://gta6safecode.com/safe/carter-mining-boathouse/) | `Varies` | safe | Other locations | conflicting |
 | [South Point Airfield bunker](https://gta6safecode.com/safe/south-point-airfield-bunker/) | `Varies` | door | Other locations | conflicting |
 | ['74 Vamos garage](https://gta6safecode.com/safe/vamos-garage/) | `2727` | door | Other locations | verified |
