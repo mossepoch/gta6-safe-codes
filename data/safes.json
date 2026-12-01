@@ -1347,7 +1347,7 @@
       "area": "Sharktooth Island, north of Waning Sands",
       "mission": null,
       "where": "Keypad at the entrance of President Russo's bunker on Sharktooth Island, the island just north of Waning Sands.",
-      "clue": "Start at the Friends of Freedom monument on Catalan Blvd in east Downtown Vice City and talk to the veteran, Jose Bermudez. He sends you to his apartment in Little Cuba (NW 4th Avenue, the salmon building with Cuban flags), where a bunker blueprint, a recording and a photo marked \"Sharktooth Island\" lead you to the island; note the date on the photo. Six digits, keep the leading zero.",
+      "clue": "Start at the Friends of Freedom monument on Catalan Blvd in east Downtown Vice City and talk to the veteran, Jose Bermudez. He sends you to his apartment in Little Cuba (NW 4th Avenue, the salmon building with Cuban flags), where a bunker blueprint, a recording and a photo marked \"Sharktooth Island\" lead you to the island; note the date on the photo. Six digits, keep the leading zero. One door-code list prints 010137; that swaps the last digits, and the photo date gives 010317.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/presidents-bunker-door/"
     },
