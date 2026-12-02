@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 110,
+  "count": 111,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1398,6 +1398,21 @@
       "clue": "Guides disagree on where the number comes from. One says it is written on a whiteboard near the entrance of the secret underground room at the end of Dr. Merle's Strangers and Freaks mission The Final Flush; others say no in-game clue has been found and players found 3612 by trying combinations. Either way the code is the same in every save.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/frampton-island-bunker/"
+    },
+    {
+      "slug": "moreau-garage-nancys-crawler",
+      "name": "Nancy's garage lock-up (Moreau)",
+      "code": "6156",
+      "altCodes": [],
+      "kind": "door",
+      "category": "hidden",
+      "region": "Other locations",
+      "area": "Shore north-east of Grayson, toward Moreau",
+      "mission": null,
+      "where": "A locked garage lock-up beside Nancy's house on the shore north-east of Grayson, on the way to Moreau. The keypad is on the garage.",
+      "clue": "Not at the garage. The code is on the computer in the small office hut at the foot of the Manifest Canyon cell / radio tower: a sticky note on the monitor reads \"Garage Lock Up, new code 6156\". The hut is locked on your first visit (a voice tells you to leave); come back a couple of in-game days later and the door opens.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/moreau-garage-nancys-crawler/"
     },
     {
       "slug": "247-ocean-beach",
