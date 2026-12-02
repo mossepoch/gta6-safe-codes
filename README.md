@@ -31,7 +31,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Kingpin Bowling](https://gta6safecode.com/safe/kingpin-bowling/) | `0300` | safe | Port Gellhorn | verified |
 | [Delights Cabaret (Frankie's office)](https://gta6safecode.com/safe/delights-cabaret/) | `2008` | safe | Port Gellhorn | verified |
 | [Avery Pawn](https://gta6safecode.com/safe/avery-pawn/) | `Random` | safe | Port Gellhorn | verified |
-| [Port Gellhorn trailer](https://gta6safecode.com/safe/port-gellhorn-trailer/) | `5710` | safe | Port Gellhorn | reported |
+| [Port Gellhorn Trailer](https://gta6safecode.com/safe/port-gellhorn-trailer/) | `5710` | safe | Port Gellhorn | reported |
 | [June Import & Export](https://gta6safecode.com/safe/june-import-export/) | `No code` | safe | Port Gellhorn | verified |
 | [Port Gellhorn Stash House](https://gta6safecode.com/safe/port-gellhorn-stash-house/) | `No code` | safe | Port Gellhorn | verified |
 | [Backroom Weed Front (Pearl House Hair Salon)](https://gta6safecode.com/safe/backroom-weed-front/) | `No code` | safe | Port Gellhorn | verified |
