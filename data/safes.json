@@ -946,7 +946,8 @@
       "code": "1282",
       "altCodes": [
         "0601",
-        "9665"
+        "9665",
+        "8041"
       ],
       "kind": "safe",
       "category": "story",
@@ -954,7 +955,7 @@
       "area": "Waning Sands, Leonard County",
       "mission": "Yasmani's Vangelico Ring job (Chapter 3); also a free-roam Smash 'n' Grab",
       "where": "Office straight ahead behind the staff-only door at the back of the store; the alarm panel is right next to that door. GTA6Heists places the store in Unit 01 of the Evergreen Mall in Waning Sands.",
-      "clue": "1282 is the Kowalski code GameRant and gta6.house give for Yasmani's Vangelico Ring job. Outside that job the store is an ordinary Smash 'n' Grab, and free-roam jewelry safes get a new code per save: GTA6Heists saw 0601 on screen in one run, and GTABase's map logs 9665 for the Kowalski safe. Those were other players' games, so yours is probably different. If none works, threaten an employee and choose \"Safe Code?\", look for a note in the office, or use a sticky bomb.",
+      "clue": "1282 is the Kowalski code GameRant and gta6.house give for Yasmani's Vangelico Ring job. Outside that job the store is an ordinary Smash 'n' Grab, and free-roam jewelry safes get a new code per save: GTA6Heists saw 0601 on screen in one run, and GTABase's map logs 9665 for the Kowalski safe, with another member reporting 8041. Those were other players' games, so yours is probably different. If none works, threaten an employee and choose \"Safe Code?\", look for a note in the office, or use a sticky bomb.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/kowalski-jewelry/"
     },
