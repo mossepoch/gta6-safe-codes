@@ -114,6 +114,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | ['74 Vamos garage](https://gta6safecode.com/safe/vamos-garage/) | `2727` | door | Other locations | verified |
 | [President's Bunker door (Sharktooth Island)](https://gta6safecode.com/safe/presidents-bunker-door/) | `010317` | door | Other locations | verified |
 | [President's Bunker safe](https://gta6safecode.com/safe/presidents-bunker-safe/) | `2975` | safe | Other locations | verified |
+| [Frampton Island bunker door](https://gta6safecode.com/safe/frampton-island-bunker/) | `3612` | door | Other locations | verified |
 | [IAA Black Site hatch](https://gta6safecode.com/safe/iaa-black-site-hatch/) | `085355` | door | Other locations | verified |
 | [Roval Jewelry (Decor District)](https://gta6safecode.com/safe/roval-jewelry/) | `Random` | safe | Vice City | reported |
 | [Legendary Custom Jewelry (Ocean Beach mall)](https://gta6safecode.com/safe/legendary-custom-jewelry/) | `Random` | safe | Vice City | reported |

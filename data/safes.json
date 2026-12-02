@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 108,
+  "count": 109,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1383,6 +1383,21 @@
       "clue": "Sit at the president's desk and use the phone in the drawer to start a radio broadcast in the next room. A classified document in the desk lists Protocol #2 as 2341: put the broadcast digits in that order and you get 2975. Typing 2341 itself does not work.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/presidents-bunker-safe/"
+    },
+    {
+      "slug": "frampton-island-bunker",
+      "name": "Frampton Island bunker door",
+      "code": "3612",
+      "altCodes": [],
+      "kind": "door",
+      "category": "hidden",
+      "region": "Other locations",
+      "area": "Frampton Island, north-east of Lummox County",
+      "mission": null,
+      "where": "Keypad on the bunker door at the northern tip of Frampton Island, the island off the north-east corner of Lummox County near Partridge Bay. Boat or aircraft only.",
+      "clue": "Guides disagree on where the number comes from. One says it is written on a whiteboard near the entrance of the secret underground room at the end of Dr. Merle's Strangers and Freaks mission The Final Flush; others say no in-game clue has been found and players found 3612 by trying combinations. Either way the code is the same in every save.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/frampton-island-bunker/"
     },
     {
       "slug": "iaa-black-site-hatch",
