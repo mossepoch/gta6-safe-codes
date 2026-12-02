@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 109,
+  "count": 110,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1398,6 +1398,21 @@
       "clue": "Guides disagree on where the number comes from. One says it is written on a whiteboard near the entrance of the secret underground room at the end of Dr. Merle's Strangers and Freaks mission The Final Flush; others say no in-game clue has been found and players found 3612 by trying combinations. Either way the code is the same in every save.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/frampton-island-bunker/"
+    },
+    {
+      "slug": "247-ocean-beach",
+      "name": "247 store safe (Ocean Beach)",
+      "code": "1739",
+      "altCodes": [],
+      "kind": "safe",
+      "category": "hidden",
+      "region": "Vice City",
+      "area": "Ocean Beach, Vice-Dale County",
+      "mission": null,
+      "where": "Titanvault safe in the storage room at the back of the 247 convenience store in Ocean Beach. The shop sits up a short flight of stairs; inside, take the right-hand door with the No Smoking sign, walk down the dark corridor and the storage room is the one lit blue at the end.",
+      "clue": "The notes on the storage-room desk and walls point to the number, but you can type 1739 straight away. If you hold the shop up instead, the owner can give you the code. Guides agree the number is the same in every save.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/247-ocean-beach/"
     },
     {
       "slug": "iaa-black-site-hatch",
