@@ -875,7 +875,7 @@
       "region": "Ambrosia & Leonard County",
       "area": "Central Ambrosia, behind a charity car wash",
       "mission": null,
-      "where": "Small safe in the office at the back of the garage, behind the bar table where the shotgun lies.",
+      "where": "Hog Stars Garage is in central Ambrosia, behind a charity car wash, just east of Irons Building Supply. The small safe is in the office at the back of the garage, behind the bar table where the shotgun lies.",
       "clue": "No keypad and no code: use Break Open and work the lock with the stick.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/hog-stars-garage/"
@@ -1538,7 +1538,7 @@
       "area": "Ocean Beach, near Legendary Custom Jewelry and Rococo Rich",
       "mission": "Smash 'n' Grab (jewelry stores open in Chapter 3)",
       "where": "Back office behind the shop floor, with the alarm and the camera recorder.",
-      "clue": "No one has published a working number for Akoya yet. Look for a sticky note in the back office, or as a last resort aim at an employee and keep pressing Threaten until the prompt reads Safe code?.",
+      "clue": "No one has published a working number for Akoya yet. Look for a sticky note in the back office, or as a last resort aim at an employee and keep pressing Threaten until the prompt reads Safe code?. Since Title Update 1.003 (Nov 30, 2026) the Threaten prompt has no cooldown, so you can press it back-to-back.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/akoya-jewelers/"
     },
@@ -1726,7 +1726,7 @@
       "area": "Vice City, in the Gold Blammer search area",
       "mission": "Smash 'n' Grab; one of the four stores in Yasmani's Steal the Gold Blammer",
       "where": "Safe on the right side of the shop, reached through the garage behind the store.",
-      "clue": "Free-roam pawn shop codes roll per save: threaten the clerk until the prompt reads Safe code?, or look for a note in the back.",
+      "clue": "Free-roam pawn shop codes roll per save: threaten the clerk until the prompt reads Safe code?, or look for a note in the back. Since Title Update 1.003 (Nov 30, 2026) the Threaten prompt has no cooldown, so you can press it back-to-back.",
       "status": "reported",
       "url": "https://gta6safecode.com/safe/dorado-pawn/"
     },
