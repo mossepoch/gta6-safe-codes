@@ -117,6 +117,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Frampton Island bunker door](https://gta6safecode.com/safe/frampton-island-bunker/) | `3612` | door | Other locations | verified |
 | [Nancy's garage lock-up (Moreau)](https://gta6safecode.com/safe/moreau-garage-nancys-crawler/) | `6156` | door | Other locations | verified |
 | [247 store safe (Ocean Beach)](https://gta6safecode.com/safe/247-ocean-beach/) | `1739` | safe | Vice City | verified |
+| [Sunken ship Gabriella (bridge safe)](https://gta6safecode.com/safe/sunken-ship-gabriella/) | `0521` | safe | Leonida Keys | verified |
 | [IAA Black Site hatch](https://gta6safecode.com/safe/iaa-black-site-hatch/) | `085355` | door | Other locations | verified |
 | [Roval Jewelry (Decor District)](https://gta6safecode.com/safe/roval-jewelry/) | `Random` | safe | Vice City | reported |
 | [Legendary Custom Jewelry (Ocean Beach mall)](https://gta6safecode.com/safe/legendary-custom-jewelry/) | `Random` | safe | Vice City | reported |

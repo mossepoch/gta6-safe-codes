@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 111,
+  "count": 112,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1428,6 +1428,21 @@
       "clue": "The notes on the storage-room desk and walls point to the number, but you can type 1739 straight away. If you hold the shop up instead, the owner can give you the code. Guides agree the number is the same in every save.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/247-ocean-beach/"
+    },
+    {
+      "slug": "sunken-ship-gabriella",
+      "name": "Sunken ship Gabriella (bridge safe)",
+      "code": "0521",
+      "altCodes": [],
+      "kind": "safe",
+      "category": "hidden",
+      "region": "Leonida Keys",
+      "area": "Leonida Bay, between two small islands",
+      "mission": null,
+      "where": "Titanvault safe in the back room of the bridge on the Gabriella, the cargo ship that sinks at the end of Kenton's last mission (Maritime Disputes). The wreck lies underwater in Leonida Bay between two small islands; a yellow part of the hull still sticks out above the surface.",
+      "clue": "The number is painted on the ship in two halves: 05 by the door you swim in through, and 21 on the cargo hold wall (section 05, hold 21). Enter it with the leading zero: 0521. Sticky bombs and the rocket launcher don't open this safe, so you need the code.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/sunken-ship-gabriella/"
     },
     {
       "slug": "iaa-black-site-hatch",
