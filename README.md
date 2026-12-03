@@ -5,6 +5,8 @@ Every known **GTA 6 safe code, door code, keypad code and computer password** in
 - `data/safes.json` – full records: code, alternative codes, region, where the safe is, where the clue is, verification status and a link to the guide page.
 - `data/safes.csv` – the same list in a spreadsheet-friendly format.
 
+Coordinates: `inGameCoordinates` is `{ x, y }` in metres, in the same in-game coordinate system as [GTADB](https://gtadb.org/) (`inGameCoordinates` there). They are **approximate**: usually the building, sometimes only the street block or district, so allow roughly 100–200 m. Records without a reliable position have `null`. The CSV has the same values in `x` / `y`.
+
 Status meanings: **verified** (several independent sources agree), **reported** (one source so far), **conflicting** (sources disagree – check `altCodes`). Stores, pawn shops, jewelers and banks robbed in free roam use a random code each time; those rows say so instead of giving a number.
 
 Searchable list with maps, routes, loot and videos: **[gta6safecode.com](https://gta6safecode.com/)**. Also: [GTA 6 door codes](https://gta6safecode.com/gta-6-door-codes/) · [safe codes by chapter](https://gta6safecode.com/gta-6-chapters/) · [how to open safes](https://gta6safecode.com/how-to-open-safes/).
@@ -16,7 +18,7 @@ const { safes } = await fetch("https://raw.githubusercontent.com/mossepoch/gta6-
 console.log(safes.find((s) => s.slug === "kingpin-bowling").code); // "0300"
 ```
 
-Building an interactive map, a Discord bot or a checklist app? Go ahead. The data is **CC BY 4.0**: credit with a link to https://gta6safecode.com/.
+Building an interactive map, a Discord bot or a checklist app? Go ahead. The data is **CC BY 4.0** (see [LICENSE](LICENSE)): credit with a link to https://gta6safecode.com/.
 
 ## Found a code that's missing or wrong?
 
