@@ -122,6 +122,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Sunken ship Gabriella (bridge safe)](https://gta6safecode.com/safe/sunken-ship-gabriella/) | `0521` | safe | Leonida Keys | verified |
 | [Prison tunnel garage (Emancipator Stallion)](https://gta6safecode.com/safe/prison-tunnel-garage/) | `120113` | door | Ambrosia & Leonard County | verified |
 | [IAA Black Site hatch](https://gta6safecode.com/safe/iaa-black-site-hatch/) | `085355` | door | Other locations | verified |
+| [Brainwashing Puzzle keypad (IAA Black Site)](https://gta6safecode.com/safe/brainwashing-puzzle-keypad/) | `090607` | door | Other locations | verified |
 | [Roval Jewelry (Decor District)](https://gta6safecode.com/safe/roval-jewelry/) | `Random` | safe | Vice City | reported |
 | [Legendary Custom Jewelry (Ocean Beach mall)](https://gta6safecode.com/safe/legendary-custom-jewelry/) | `Random` | safe | Vice City | reported |
 | [Ayoka Jewelers](https://gta6safecode.com/safe/ayoka-jewelers/) | `Random` | safe | Vice City | reported |

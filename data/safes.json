@@ -2,7 +2,7 @@
   "updated": "2026-11-30",
   "source": "https://gta6safecode.com/",
   "license": "CC BY 4.0",
-  "count": 113,
+  "count": 114,
   "safes": [
     {
       "slug": "brooks-boatworks",
@@ -1911,6 +1911,23 @@
         "y": -1800
       },
       "coordinatePrecision": "approximate"
+    },
+    {
+      "slug": "brainwashing-puzzle-keypad",
+      "name": "Brainwashing Puzzle keypad (IAA Black Site)",
+      "code": "090607",
+      "altCodes": [],
+      "kind": "door",
+      "category": "hidden",
+      "region": "Other locations",
+      "area": "IAA Black Site, woods near Big Pine, North Mariana County",
+      "mission": null,
+      "where": "Inside the simulation you enter from the chair in the IAA Black Site. The keypad is on the door at the end of the hallway to the right of the reception desk, in the clean (past) version of the building.",
+      "clue": "In the ruined (future) version, note which three dormitory beds are still intact, then answer the red phone in the office with the smashed window to hear the order. Jump back to the past with the reception clock and read the numbers above those beds: 09, 06 and 07 make 090607. Six digits, keep the leading zero. The computer behind the door takes the login President / Russo / 0612.",
+      "status": "verified",
+      "url": "https://gta6safecode.com/safe/brainwashing-puzzle-keypad/",
+      "inGameCoordinates": null,
+      "coordinatePrecision": null
     },
     {
       "slug": "roval-jewelry",
