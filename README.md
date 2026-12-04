@@ -40,7 +40,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Casa de Empeño (pawn shop)](https://gta6safecode.com/safe/casa-de-empeno/) | `1680` | safe | Vice City | verified |
 | [Richardson Jewelry & Diamonds](https://gta6safecode.com/safe/richardson-jewelry/) | `6815` | safe | Vice City | verified |
 | [Donovan Banks & Co.](https://gta6safecode.com/safe/donovan-banks/) | `0104` | safe | Vice City | verified |
-| [Fleeca bank (Credit Check)](https://gta6safecode.com/safe/fleeca-credit-check/) | `Random` | safe | Other locations | conflicting |
+| [Fleeca bank (Credit Check)](https://gta6safecode.com/safe/fleeca-credit-check/) | `Random` | safe | Vice City | conflicting |
 | [Kitty Litter lab, Balsero](https://gta6safecode.com/safe/kitty-litter-lab/) | `1999` | door | Vice City | verified |
 | [Leonida Carrier Warehouse](https://gta6safecode.com/safe/leonida-carrier-warehouse/) | `9256` | safe | Vice City | verified |
 | [Casa Guardia](https://gta6safecode.com/safe/casa-guardia/) | `1965` | safe | Vice City | verified |
@@ -61,7 +61,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Slum House](https://gta6safecode.com/safe/slum-house/) | `9790` | safe | Vice City | conflicting |
 | [Ocean Beach Lab](https://gta6safecode.com/safe/ocean-beach-lab/) | `No code` | safe | Vice City | verified |
 | [Parlor Apartments](https://gta6safecode.com/safe/parlor-apartments/) | `No code` | safe | Vice City | verified |
-| [Abandoned laundry, Belville](https://gta6safecode.com/safe/belville-abandoned-laundry/) | `62412` | safe | Vice City | verified |
+| [Abandoned laundry, Belville](https://gta6safecode.com/safe/belville-abandoned-laundry/) | `62412` | safe | Ambrosia & Leonard County | verified |
 | [Vespucci Mansion (armory safes)](https://gta6safecode.com/safe/vespucci-mansion/) | `No code` | safe | Vice City | verified |
 | [Marbelle Hotel (haunted hotel)](https://gta6safecode.com/safe/marbelle-hotel/) | `955214` | safe | Vice City | verified |
 | [First Impressions loading garage](https://gta6safecode.com/safe/first-impressions-garage/) | `2404` | door | Vice City | verified |
