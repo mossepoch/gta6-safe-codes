@@ -55,7 +55,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Chatfield Storage & Logistics](https://gta6safecode.com/safe/chatfield-storage/) | `5800` | safe | Vice City | verified |
 | [Sound4Sound Studio](https://gta6safecode.com/safe/sound4sound-studio/) | `No code` | safe | Vice City | verified |
 | [Illegal Goods Store](https://gta6safecode.com/safe/illegal-goods-store/) | `No code` | safe | Vice City | verified |
-| [Stormy (back room)](https://gta6safecode.com/safe/stormy/) | `7869` | safe | Vice City | verified |
+| [Stormy (back room)](https://gta6safecode.com/safe/stormy/) | `7869` | safe | Vice City | reported |
 | [Uncle Jack's Liquor (Bayside)](https://gta6safecode.com/safe/uncle-jacks-liquor/) | `7869` | safe | Vice City | verified |
 | [Covgari jewelry store (Decor District)](https://gta6safecode.com/safe/covgari-jewelry/) | `5200` | safe | Vice City | conflicting |
 | [Slum House](https://gta6safecode.com/safe/slum-house/) | `9790` | safe | Vice City | conflicting |
