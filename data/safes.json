@@ -558,10 +558,10 @@
       "kind": "safe",
       "category": "hidden",
       "region": "Vice City",
-      "area": null,
+      "area": "Bayside",
       "mission": null,
-      "where": "Safe in the back room.",
-      "clue": "Listed the same on GameRant and the GTABase safe map. The same 7869 is also given for the back-room safe at Uncle Jack's Liquor in Bayside (GamerHour, Tracker.gg); no guide has said whether \"Stormy\" is that same back room, so if you are hunting this one, the Uncle Jack's Liquor page has the full route.",
+      "where": "Safe in a back room in Bayside, Vice City. The GTABase map pin labelled Stormy sits just south-west of the Bayside label.",
+      "clue": "The number arrives as a phone message from Tyson Kowalski, sent from Tahiti, telling the reader the safe is 7869 and to cash up (Gameta, KeenGamer). The text never names the safe, so guides attach it to the pin GTABase calls Stormy. The same 7869 opens the back-office safe at Uncle Jack's Liquor in Bayside (GamerHour, Tracker.gg); no guide has said outright whether that is the same back room.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/stormy/",
       "inGameCoordinates": {
