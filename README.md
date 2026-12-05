@@ -99,7 +99,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Pelican Valley research outpost](https://gta6safecode.com/safe/pelican-valley-outpost/) | `0072` | safe | Mount Kalaga & Countryside | verified |
 | [Pelican Valley outpost computer](https://gta6safecode.com/safe/pelican-valley-computer/) | `CLEAVES` | password | Mount Kalaga & Countryside | verified |
 | [Pelican Valley boathouse (dock door)](https://gta6safecode.com/safe/pelican-valley-boathouse/) | `0212` | door | Mount Kalaga & Countryside | verified |
-| [Cottonmouth Lake trailer](https://gta6safecode.com/safe/cottonmouth-lake-trailer/) | `44017` | safe | Mount Kalaga & Countryside | verified |
+| [Cottonmouth Lake trailer](https://gta6safecode.com/safe/cottonmouth-lake-trailer/) | `44017` | safe | Grassrivers & Alligator Creek | verified |
 | [Lake Tallaloko ritual room (cabin door)](https://gta6safecode.com/safe/lake-tallaloko-ritual-room/) | `7304` | door | Mount Kalaga & Countryside | verified |
 | [M7 Weed Grow (RV and warehouse safes)](https://gta6safecode.com/safe/m7-weed-grow/) | `No code` | safe | Mount Kalaga & Countryside | verified |
 | [Gas Station Meth Front (247 Gas Station)](https://gta6safecode.com/safe/gas-station-meth-front/) | `No code` | safe | Mount Kalaga & Countryside | verified |
@@ -107,16 +107,16 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Manatee Motel](https://gta6safecode.com/safe/manatee-motel/) | `No code` | safe | Mount Kalaga & Countryside | verified |
 | [Mount Kalaga firewatch shed](https://gta6safecode.com/safe/mount-kalaga-firewatch-shed/) | `69185` | door | Mount Kalaga & Countryside | verified |
 | [Father Scrumpy's Red Apple Orchard garage](https://gta6safecode.com/safe/red-apple-orchard-garage/) | `360782` | door | Mount Kalaga & Countryside | verified |
-| [Sundown Private Airfield hangar](https://gta6safecode.com/safe/sundown-airfield-hangar/) | `3718` | safe | Other locations | verified |
+| [Sundown Private Airfield hangar](https://gta6safecode.com/safe/sundown-airfield-hangar/) | `3718` | safe | Ambrosia & Leonard County | verified |
 | [Tiger Mansion (house robbery)](https://gta6safecode.com/safe/tiger-mansion/) | `4377` | safe | Other locations | reported |
 | [Catalan Key guarded house](https://gta6safecode.com/safe/catalan-key-guarded-house/) | `Varies` | safe | Vice City | verified |
 | [Rococo Rich (Yasmani's Watch Job)](https://gta6safecode.com/safe/rococo-rich/) | `5853` | safe | Vice City | verified |
-| [Carter Mining Boathouse](https://gta6safecode.com/safe/carter-mining-boathouse/) | `Varies` | safe | Other locations | conflicting |
+| [Carter Mining Boathouse](https://gta6safecode.com/safe/carter-mining-boathouse/) | `Varies` | safe | Mount Kalaga & Countryside | conflicting |
 | [South Point Airfield bunker](https://gta6safecode.com/safe/south-point-airfield-bunker/) | `Varies` | door | Other locations | conflicting |
-| ['74 Vamos garage](https://gta6safecode.com/safe/vamos-garage/) | `2727` | door | Other locations | verified |
+| ['74 Vamos garage](https://gta6safecode.com/safe/vamos-garage/) | `2727` | door | Mount Kalaga & Countryside | verified |
 | [President's Bunker door (Sharktooth Island)](https://gta6safecode.com/safe/presidents-bunker-door/) | `010317` | door | Other locations | verified |
 | [President's Bunker safe](https://gta6safecode.com/safe/presidents-bunker-safe/) | `2975` | safe | Other locations | verified |
-| [Frampton Island bunker door](https://gta6safecode.com/safe/frampton-island-bunker/) | `3612` | door | Other locations | verified |
+| [Frampton Island bunker door](https://gta6safecode.com/safe/frampton-island-bunker/) | `3612` | door | Mount Kalaga & Countryside | verified |
 | [Nancy's garage lock-up (Moreau)](https://gta6safecode.com/safe/moreau-garage-nancys-crawler/) | `6156` | door | Other locations | verified |
 | [247 store safe (Ocean Beach)](https://gta6safecode.com/safe/247-ocean-beach/) | `1739` | safe | Vice City | verified |
 | [Sunken ship Gabriella (bridge safe)](https://gta6safecode.com/safe/sunken-ship-gabriella/) | `0521` | safe | Leonida Keys | verified |
