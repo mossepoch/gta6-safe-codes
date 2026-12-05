@@ -96,9 +96,9 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [Industrial Weed Grow](https://gta6safecode.com/safe/industrial-weed-grow/) | `No code` | safe | Grassrivers & Alligator Creek | verified |
 | [Mill Station Radar Base](https://gta6safecode.com/safe/mill-station-radar-base/) | `No code` | safe | Grassrivers & Alligator Creek | verified |
 | [Nova Auto Junkyard](https://gta6safecode.com/safe/nova-auto-junkyard/) | `7777` | safe | Mount Kalaga & Countryside | verified |
-| [Pelican Valley research outpost](https://gta6safecode.com/safe/pelican-valley-outpost/) | `0072` | safe | Mount Kalaga & Countryside | verified |
-| [Pelican Valley outpost computer](https://gta6safecode.com/safe/pelican-valley-computer/) | `CLEAVES` | password | Mount Kalaga & Countryside | verified |
-| [Pelican Valley boathouse (dock door)](https://gta6safecode.com/safe/pelican-valley-boathouse/) | `0212` | door | Mount Kalaga & Countryside | verified |
+| [Pelican Valley research outpost](https://gta6safecode.com/safe/pelican-valley-outpost/) | `0072` | safe | Grassrivers & Alligator Creek | verified |
+| [Pelican Valley outpost computer](https://gta6safecode.com/safe/pelican-valley-computer/) | `CLEAVES` | password | Grassrivers & Alligator Creek | verified |
+| [Pelican Valley boathouse (dock door)](https://gta6safecode.com/safe/pelican-valley-boathouse/) | `0212` | door | Grassrivers & Alligator Creek | verified |
 | [Cottonmouth Lake trailer](https://gta6safecode.com/safe/cottonmouth-lake-trailer/) | `44017` | safe | Grassrivers & Alligator Creek | verified |
 | [Lake Tallaloko ritual room (cabin door)](https://gta6safecode.com/safe/lake-tallaloko-ritual-room/) | `7304` | door | Mount Kalaga & Countryside | verified |
 | [M7 Weed Grow (RV and warehouse safes)](https://gta6safecode.com/safe/m7-weed-grow/) | `No code` | safe | Mount Kalaga & Countryside | verified |
