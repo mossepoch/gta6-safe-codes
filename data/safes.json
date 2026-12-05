@@ -2182,7 +2182,9 @@
       "slug": "lombank-downtown",
       "name": "Lombank, Downtown",
       "code": "Random",
-      "altCodes": [],
+      "altCodes": [
+        "6749"
+      ],
       "kind": "safe",
       "category": "random",
       "region": "Vice City",
