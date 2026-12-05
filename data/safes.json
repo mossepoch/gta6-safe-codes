@@ -135,7 +135,7 @@
       "area": "Southern Port Gellhorn, south of Sarena's Bargain Store",
       "mission": null,
       "where": "Small Kolt & Associates warehouse in southern Port Gellhorn, just south of Sarena's Bargain Store. The safe sits inside, next to the weapon case on the table by the fridge.",
-      "clue": "There is no keypad: the safe offers Break Open. Use the right stick to find the spot and fill the circle. One list gives 6969 for this safe, but that is the La Cascara Motel code.",
+      "clue": "There is no keypad: the safe offers Break Open, the screwdriver minigame. Use the right stick to find the spot and fill the circle. The guides that actually robbed the warehouse and wrote up the route (GamingProMax, ShowGamer and GamerHour's stealth run) all open it this way, and Tracker.gg also lists it as no code, screwdriver. One smaller list gives 6969 without a walkthrough; 6969 is the La Cascara Motel code, and the Kolt notebook in this garage is what points you to that motel, which is probably how the number got attached here. We go with no code because every route write-up reaches the safe and none of them mentions a keypad.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/june-import-export/",
       "inGameCoordinates": {
