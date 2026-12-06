@@ -1003,7 +1003,7 @@
       "area": "Belpoint Island, Capri Sound (west of Capri)",
       "mission": null,
       "where": "Keypad safe in a small compartment in the middle section of the wrecked yacht on the Belpoint Island shore. A painting hangs on the compartment wall; the safe is to your right as you climb in.",
-      "clue": "The combination is behind the painting next to the safe. Sources that actually walked the yacht or read the painting give the six-digit 731997: GamerHour's step-by-step walkthrough, a GTABase member report, ExploreGTA6 and Tracker.gg (which now lists 731997 first). GameRant, gta6.house, Dexerto and TechWiser list 4242 in their code tables, without a walkthrough. MetaForge lists 7319, which looks like the first four digits of 731997. Check the painting, enter 731997, and fall back to 4242 only if it fails.",
+      "clue": "The combination is behind the painting next to the safe. Sources that actually walked the yacht or read the painting give the six-digit 731997: GamerHour's step-by-step walkthrough, a GTABase member report, ExploreGTA6, Tracker.gg (which now lists 731997 first), MapMaster and Gamer.org; gta6.house's own watch guide also uses 731997 for this safe. GameRant, gta6.house's code table, Dexerto and TechWiser list 4242 in their code tables, without a walkthrough. MetaForge lists 7319, which looks like the first four digits of 731997, and says the code is on the left wall, which is the wall the painting hangs on. Check the painting, enter 731997, and fall back to 4242 only if it fails.",
       "status": "conflicting",
       "url": "https://gta6safecode.com/safe/belpoint-shipwreck/",
       "inGameCoordinates": {
