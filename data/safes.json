@@ -541,7 +541,7 @@
       "area": "Southside",
       "mission": null,
       "where": "Office safe on the table by the window. Two gang members guard the office; take the yellow lift in the back alley to the roof and drop through the far (eastern) hatch onto the office.",
-      "clue": "No keypad. Break it open.",
+      "clue": "No keypad and no code: just use the prompt on the safe. GTA6Heists found it already standing open; if yours is shut, choose Break Open and work the dial.",
       "status": "verified",
       "url": "https://gta6safecode.com/safe/illegal-goods-store/",
       "inGameCoordinates": {
