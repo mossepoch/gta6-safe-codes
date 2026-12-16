@@ -117,7 +117,7 @@ Open an issue with the location, the code and where you saw the clue (a screensh
 | [President's Bunker door (Sharktooth Island)](https://gta6safecode.com/safe/presidents-bunker-door/) | `010317` | door | Other locations | verified |
 | [President's Bunker safe](https://gta6safecode.com/safe/presidents-bunker-safe/) | `2975` | safe | Other locations | verified |
 | [Frampton Island bunker door](https://gta6safecode.com/safe/frampton-island-bunker/) | `3612` | door | Mount Kalaga & Countryside | verified |
-| [Nancy's garage lock-up (Moreau)](https://gta6safecode.com/safe/moreau-garage-nancys-crawler/) | `6156` | door | Other locations | verified |
+| [Nancy's garage lock-up (Moreau)](https://gta6safecode.com/safe/moreau-garage-nancys-crawler/) | `6156` | door | Mount Kalaga & Countryside | verified |
 | [247 store safe (Ocean Beach)](https://gta6safecode.com/safe/247-ocean-beach/) | `1739` | safe | Vice City | verified |
 | [Sunken ship Gabriella (bridge safe)](https://gta6safecode.com/safe/sunken-ship-gabriella/) | `0521` | safe | Leonida Keys | verified |
 | [Prison tunnel garage (Emancipator Stallion)](https://gta6safecode.com/safe/prison-tunnel-garage/) | `120113` | door | Ambrosia & Leonard County | verified |
